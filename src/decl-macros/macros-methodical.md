@@ -272,7 +272,7 @@ error: meta-variable `i` repeats 6 times, but `i2` repeats 3 times
 
 ## 元变量表达式
 
-> *RFC*: [rfcs#1584](https://github.com/rust-lang/rfcs/blob/master/text/3086-macro-metavar-expr.md)
+> *RFC*: [rfcs#3086](https://github.com/rust-lang/rfcs/blob/master/text/3086-macro-metavar-expr.md)
 >
 > *Tracking Issue*: [rust#83527](https://github.com/rust-lang/rust/issues/83527)
 >
